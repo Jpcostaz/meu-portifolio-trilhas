@@ -10,7 +10,6 @@ O site reúne informações sobre mim, projetos desenvolvidos e certificados con
 
 - HTML5
 - CSS3
-- JavaScript
 
 ## ✨ Funcionalidades
 
